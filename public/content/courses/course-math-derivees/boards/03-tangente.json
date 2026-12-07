@@ -1,0 +1,53 @@
+{
+  "title": "La naissance de la tangente",
+  "subtitle": "Une droite limite qui effleure la courbe",
+  "discipline": "Mathématiques",
+  "roughness": 1.1,
+  "elements": [
+    {
+      "type": "plot",
+      "x": 110,
+      "y": 60,
+      "w": 780,
+      "h": 390,
+      "expr": "0.14 * x^2 + 0.55",
+      "domain": [0, 6],
+      "range": [0, 6],
+      "xLabel": "x",
+      "yLabel": "f(x)",
+      "grid": true,
+      "color": "ink",
+      "tangents": [
+        {
+          "x": 3.0,
+          "span": 1.85,
+          "color": "blue",
+          "label": "Tangente en A",
+          "labelOffset": [-110, -28]
+        }
+      ],
+      "points": [
+        {
+          "x": 3.0,
+          "label": "A(a, f(a))",
+          "color": "ink",
+          "r": 7.5,
+          "labelPos": "below-right"
+        }
+      ]
+    },
+    {
+      "type": "card",
+      "x": 145,
+      "y": 78,
+      "w": 390,
+      "h": 155,
+      "badge": "Définition",
+      "title": "Droite limite",
+      "body": "Lorsque h → 0, la sécante se stabilise et vient effleurer la courbe exactement en A.",
+      "color": "blue",
+      "fill": "soft-blue",
+      "size": 16
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Cadrage de votre objectif",
+  "subtitle": "Relier l’intuition à la méthode",
+  "discipline": "{{discipline}}",
+  "roughness": 1.1,
+  "elements": [
+    {
+      "type": "list",
+      "x": 130,
+      "y": 105,
+      "w": 740,
+      "title": "Plan de compréhension",
+      "ordered": true,
+      "items": [
+        "Identifier la question de départ et ses mots-clés",
+        "Relier la définition formelle à un exemple concret",
+        "Vérifier la maîtrise par une application directe"
+      ]
+    }
+  ]
+}

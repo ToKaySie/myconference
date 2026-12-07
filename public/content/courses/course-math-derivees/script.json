@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "courseId": "course-math-derivees",
+  "slides": [
+    {
+      "order": 1,
+      "board": "boards/01-secante.json",
+      "title": "De la sécante à l’instant précis",
+      "subtitle": "Mesurer la pente entre deux points de la courbe",
+      "segments": [
+        {
+          "order": 1,
+          "type": "phrase",
+          "text": "Observez d’abord ces deux points A et B reliés sur la courbe."
+        },
+        {
+          "order": 2,
+          "type": "phrase",
+          "text": "La droite qui les traverse donne seulement une pente moyenne."
+        },
+        {
+          "order": 3,
+          "type": "phrase",
+          "text": "Comment alors connaître l’inclinaison exacte en un seul point ?"
+        },
+        {
+          "order": 4,
+          "type": "description",
+          "text": "Cette première diapositive installe la différence entre une pente moyenne mesurée entre deux points et la pente exacte recherchée en un seul point."
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "board": "boards/02-rapprocher.json",
+      "title": "Rapprocher B vers A",
+      "subtitle": "Réduire progressivement l’écart horizontal h",
+      "segments": [
+        {
+          "order": 1,
+          "type": "phrase",
+          "text": "Faisons glisser le point B de plus en plus près du point A."
+        },
+        {
+          "order": 2,
+          "type": "phrase",
+          "text": "À mesure que l’écart h diminue, la droite pivote doucement."
+        },
+        {
+          "order": 3,
+          "type": "phrase",
+          "text": "En zoomant très près, la courbe paraît presque droite."
+        },
+        {
+          "order": 4,
+          "type": "description",
+          "text": "La réduction progressive de l’écart h montre comment la sécante se rapproche d’une direction limite."
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "board": "boards/03-tangente.json",
+      "title": "La naissance de la tangente",
+      "subtitle": "Une droite limite qui effleure la courbe",
+      "segments": [
+        {
+          "order": 1,
+          "type": "phrase",
+          "text": "Quand h devient infiniment petit, la sécante se stabilise."
+        },
+        {
+          "order": 2,
+          "type": "phrase",
+          "text": "Elle vient effleurer la courbe exactement au point A."
+        },
+        {
+          "order": 3,
+          "type": "phrase",
+          "text": "C’est cette droite limite que l’on nomme la tangente."
+        },
+        {
+          "order": 4,
+          "type": "description",
+          "text": "La tangente apparaît comme la position limite de la sécante lorsque le second point rejoint le premier."
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "board": "boards/04-nombre-derive.json",
+      "title": "Lire le nombre dérivé f’(a)",
+      "subtitle": "La pente instantanée comme compteur de vitesse",
+      "segments": [
+        {
+          "order": 1,
+          "type": "phrase",
+          "text": "La pente de la tangente en A se note simplement f’(a)."
+        },
+        {
+          "order": 2,
+          "type": "phrase",
+          "text": "Ce nombre traduit la vitesse de variation à cet instant précis."
+        },
+        {
+          "order": 3,
+          "type": "phrase",
+          "text": "Plus f’(a) est grand, plus la pente de la courbe est raide."
+        },
+        {
+          "order": 4,
+          "type": "description",
+          "text": "Le nombre dérivé f’(a) se lit comme le coefficient directeur de la tangente et mesure la vitesse de variation locale."
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "board": "boards/05-variations.json",
+      "title": "Du signe aux variations",
+      "subtitle": "Déduire la montée et la descente sans tracer",
+      "segments": [
+        {
+          "order": 1,
+          "type": "phrase",
+          "text": "Lorsque f’(x) est positif, la fonction monte régulièrement."
+        },
+        {
+          "order": 2,
+          "type": "phrase",
+          "text": "Lorsque f’(x) s’annule, la tangente devient parfaitement plate."
+        },
+        {
+          "order": 3,
+          "type": "phrase",
+          "text": "Dès que f’(x) passe sous zéro, la courbe amorce sa descente."
+        },
+        {
+          "order": 4,
+          "type": "description",
+          "text": "Le signe de la dérivée permet de déduire les variations de la fonction sans avoir à tracer la courbe."
+        }
+      ]
+    }
+  ]
+}

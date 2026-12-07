@@ -1,0 +1,50 @@
+{
+  "title": "Mécanisme central",
+  "subtitle": "Comprendre le pourquoi avant la règle",
+  "discipline": "{{discipline}}",
+  "roughness": 1.1,
+  "elements": [
+    {
+      "type": "rect",
+      "x": 110,
+      "y": 180,
+      "w": 220,
+      "h": 110,
+      "label": "Intuition",
+      "color": "ink",
+      "fill": "soft-gray"
+    },
+    {
+      "type": "arrow",
+      "from": [330, 235],
+      "to": [430, 235],
+      "color": "blue"
+    },
+    {
+      "type": "rect",
+      "x": 430,
+      "y": 180,
+      "w": 220,
+      "h": 110,
+      "label": "Règle générale",
+      "color": "blue",
+      "fill": "soft-blue"
+    },
+    {
+      "type": "arrow",
+      "from": [650, 235],
+      "to": [740, 235],
+      "color": "green"
+    },
+    {
+      "type": "ellipse",
+      "x": 740,
+      "y": 180,
+      "w": 160,
+      "h": 110,
+      "label": "Maîtrise",
+      "color": "green",
+      "fill": "soft-green"
+    }
+  ]
+}

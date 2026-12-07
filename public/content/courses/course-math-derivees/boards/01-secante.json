@@ -1,0 +1,46 @@
+{
+  "title": "De la sécante à l’instant précis",
+  "subtitle": "Mesurer la pente entre deux points de la courbe",
+  "discipline": "Mathématiques",
+  "roughness": 1.1,
+  "elements": [
+    {
+      "type": "plot",
+      "x": 110,
+      "y": 60,
+      "w": 780,
+      "h": 390,
+      "expr": "0.14 * x^2 + 0.55",
+      "domain": [0, 6],
+      "range": [0, 6],
+      "xLabel": "x",
+      "yLabel": "f(x)",
+      "grid": true,
+      "color": "ink",
+      "secants": [
+        {
+          "x1": 1.6,
+          "x2": 4.7,
+          "color": "slate",
+          "dashed": true,
+          "extend": 0.65,
+          "label": "Droite sécante (AB)"
+        }
+      ],
+      "points": [
+        {
+          "x": 1.6,
+          "label": "A(a, f(a))",
+          "color": "blue",
+          "labelPos": "below-right"
+        },
+        {
+          "x": 4.7,
+          "label": "B(a + h, f(a + h))",
+          "color": "blue",
+          "labelPos": "above-left"
+        }
+      ]
+    }
+  ]
+}

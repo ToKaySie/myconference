@@ -1,0 +1,20 @@
+{
+  "title": "Synthèse de la séance",
+  "subtitle": "Ce qu’il faut garder en tête",
+  "discipline": "{{discipline}}",
+  "roughness": 1.1,
+  "elements": [
+    {
+      "type": "card",
+      "x": 120,
+      "y": 100,
+      "w": 760,
+      "h": 230,
+      "badge": "Synthèse",
+      "title": "L’essentiel à retenir",
+      "body": "Vous avez clarifié les bases de « {{title}} ». Retenez le lien direct entre l’intuition de départ et la formulation rigoureuse.",
+      "color": "green",
+      "fill": "soft-green"
+    }
+  ]
+}

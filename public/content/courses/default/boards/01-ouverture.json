@@ -1,0 +1,20 @@
+{
+  "title": "Ouverture : {{title}}",
+  "subtitle": "{{discipline}} · Poser l’idée centrale",
+  "discipline": "{{discipline}}",
+  "roughness": 1.1,
+  "elements": [
+    {
+      "type": "card",
+      "x": 110,
+      "y": 95,
+      "w": 780,
+      "h": 255,
+      "badge": "{{discipline}}",
+      "title": "{{title}}",
+      "body": "{{objective}}",
+      "color": "blue",
+      "fill": "soft-blue"
+    }
+  ]
+}

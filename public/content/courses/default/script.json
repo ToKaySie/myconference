@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "courseId": "default",
+  "slides": [
+    {
+      "order": 1,
+      "board": "boards/01-ouverture.json",
+      "title": "Ouverture : {{title}}",
+      "subtitle": "{{discipline}} · Poser l’idée centrale",
+      "segments": [
+        {
+          "order": 1,
+          "type": "phrase",
+          "text": "Bienvenue dans cette séance de {{discipline}}."
+        },
+        {
+          "order": 2,
+          "type": "phrase",
+          "text": "Nous explorons ensemble : {{title}}."
+        },
+        {
+          "order": 3,
+          "type": "phrase",
+          "text": "Partons d’une observation simple et intuitive."
+        },
+        {
+          "order": 4,
+          "type": "description",
+          "text": "Cette diapositive d’ouverture présente le sujet, la discipline et l’objectif général de la séance."
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "board": "boards/02-cadrage.json",
+      "title": "Cadrage de votre objectif",
+      "subtitle": "Relier l’intuition à la méthode",
+      "segments": [
+        {
+          "order": 1,
+          "type": "phrase",
+          "text": "Votre objectif est le suivant : {{objective}}"
+        },
+        {
+          "order": 2,
+          "type": "phrase",
+          "text": "Nous décomposons chaque notion étape par étape."
+        },
+        {
+          "order": 3,
+          "type": "phrase",
+          "text": "Chaque idée s’appuie sur ce qui précède."
+        },
+        {
+          "order": 4,
+          "type": "description",
+          "text": "Cette diapositive transforme l’objectif exprimé en un plan de compréhension progressif : question de départ, exemple concret, puis vérification."
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "board": "boards/03-mecanisme.json",
+      "title": "Mécanisme central",
+      "subtitle": "Comprendre le pourquoi avant la règle",
+      "segments": [
+        {
+          "order": 1,
+          "type": "phrase",
+          "text": "Regardons comment les éléments interagissent ici."
+        },
+        {
+          "order": 2,
+          "type": "phrase",
+          "text": "Le lien logique devient visible dès qu’on zoome."
+        },
+        {
+          "order": 3,
+          "type": "phrase",
+          "text": "Inutile de mémoriser sans avoir compris."
+        },
+        {
+          "order": 4,
+          "type": "description",
+          "text": "Cette diapositive relie l’intuition de départ à une règle générale, puis à une première forme de maîtrise."
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "board": "boards/04-application.json",
+      "title": "Application concrète",
+      "subtitle": "Tester l’idée sur un cas direct",
+      "segments": [
+        {
+          "order": 1,
+          "type": "phrase",
+          "text": "Appliquons ce principe à une situation claire."
+        },
+        {
+          "order": 2,
+          "type": "phrase",
+          "text": "Observez l’effet immédiat d’une petite variation."
+        },
+        {
+          "order": 3,
+          "type": "phrase",
+          "text": "Vous pouvez vérifier chaque étape visuellement."
+        },
+        {
+          "order": 4,
+          "type": "description",
+          "text": "Cette diapositive met le principe clé à l’épreuve d’un cas concret pour vérifier que la notion est réellement comprise."
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "board": "boards/05-synthese.json",
+      "title": "Synthèse de la séance",
+      "subtitle": "Ce qu’il faut garder en tête",
+      "segments": [
+        {
+          "order": 1,
+          "type": "phrase",
+          "text": "Vous disposez maintenant de l’idée directrice."
+        },
+        {
+          "order": 2,
+          "type": "phrase",
+          "text": "Retenez le lien entre intuition et formalisation."
+        },
+        {
+          "order": 3,
+          "type": "phrase",
+          "text": "Nous sommes prêts à approfondir dès que vous voulez."
+        },
+        {
+          "order": 4,
+          "type": "description",
+          "text": "Cette dernière diapositive récapitule l’essentiel : partir d’une intuition, la relier à une formulation rigoureuse, puis vérifier la maîtrise par un exemple."
+        }
+      ]
+    }
+  ]
+}

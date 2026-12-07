@@ -1,0 +1,45 @@
+{
+  "name": "precepteur",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx watch server.ts",
+    "start": "node server.js --production",
+    "build": "tsx scripts/validate-content.ts && vite build && esbuild server.ts --bundle --platform=node --format=esm --packages=external --outfile=server.js",
+    "preview": "vite preview",
+    "clean": "rimraf dist server.js coverage",
+    "lint": "tsc --noEmit",
+    "test": "tsx scripts/validate-content.ts && node --import tsx --test \"src/**/*.test.ts\" \"server/**/*.test.ts\"",
+    "validate:content": "tsx scripts/validate-content.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^3.7.0",
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.1",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.7.5",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.23.24",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "roughjs": "^4.6.6",
+    "vite": "^8.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.4.21",
+    "esbuild": "^0.25.0",
+    "rimraf": "^6.1.4",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.21.0",
+    "typescript": "^7.0.2",
+    "@types/express": "^4.17.21"
+  }
+}

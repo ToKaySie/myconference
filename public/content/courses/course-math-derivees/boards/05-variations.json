@@ -1,0 +1,58 @@
+{
+  "title": "Du signe aux variations",
+  "subtitle": "Déduire la montée et la descente sans tracer",
+  "discipline": "Mathématiques",
+  "roughness": 1.1,
+  "elements": [
+    {
+      "type": "plot",
+      "x": 110,
+      "y": 65,
+      "w": 780,
+      "h": 385,
+      "expr": "-0.32 * (x - 3)^2 + 4.1",
+      "domain": [0, 6],
+      "range": [0, 5.5],
+      "xLabel": "x",
+      "yLabel": "f(x)",
+      "grid": true,
+      "color": "ink",
+      "tangents": [
+        {
+          "x": 3,
+          "span": 1.4,
+          "color": "blue"
+        }
+      ],
+      "points": [
+        {
+          "x": 3,
+          "label": "Maximum · f’(x) = 0",
+          "color": "blue",
+          "r": 7.5,
+          "labelPos": "above"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 240,
+      "y": 235,
+      "text": "f’(x) > 0\nLa courbe monte",
+      "size": 17,
+      "color": "green",
+      "align": "center",
+      "font": "sans"
+    },
+    {
+      "type": "text",
+      "x": 760,
+      "y": 235,
+      "text": "f’(x) < 0\nLa courbe descend",
+      "size": 17,
+      "color": "red",
+      "align": "center",
+      "font": "sans"
+    }
+  ]
+}

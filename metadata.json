@@ -1,0 +1,6 @@
+{
+  "name": "Précepteur",
+  "description": "Plateforme de cours particuliers avec des professeurs IA, conçue pour apprendre à son rythme hors du cadre scolaire traditionnel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

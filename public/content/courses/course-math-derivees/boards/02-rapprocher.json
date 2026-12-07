@@ -1,0 +1,64 @@
+{
+  "title": "Rapprocher B vers A",
+  "subtitle": "Réduire progressivement l’écart horizontal h",
+  "discipline": "Mathématiques",
+  "roughness": 1.1,
+  "elements": [
+    {
+      "type": "plot",
+      "x": 110,
+      "y": 60,
+      "w": 780,
+      "h": 390,
+      "expr": "0.14 * x^2 + 0.55",
+      "domain": [0, 6],
+      "range": [0, 6],
+      "xLabel": "x",
+      "yLabel": "f(x)",
+      "grid": true,
+      "color": "ink",
+      "secants": [
+        {
+          "x1": 1.8,
+          "x2": 3.3,
+          "color": "slate",
+          "dashed": true,
+          "extend": 0.9
+        }
+      ],
+      "arrows": [
+        {
+          "fromX": 3.25,
+          "toX": 2.0,
+          "dy": 34,
+          "label": "h → 0",
+          "color": "blue"
+        }
+      ],
+      "points": [
+        {
+          "x": 1.8,
+          "label": "A",
+          "color": "blue",
+          "labelPos": "below-right"
+        },
+        {
+          "x": 3.3,
+          "label": "B",
+          "color": "ink",
+          "labelPos": "above-left"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "x": 145,
+      "y": 78,
+      "w": 330,
+      "h": 114,
+      "label": "Taux d’accroissement",
+      "formula": "τ(h) = [ f(a + h) − f(a) ] / h",
+      "color": "blue"
+    }
+  ]
+}

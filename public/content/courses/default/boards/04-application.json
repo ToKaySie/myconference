@@ -1,0 +1,19 @@
+{
+  "title": "Application concrète",
+  "subtitle": "Tester l’idée sur un cas direct",
+  "discipline": "{{discipline}}",
+  "roughness": 1.1,
+  "elements": [
+    {
+      "type": "formula",
+      "x": 150,
+      "y": 120,
+      "w": 700,
+      "h": 200,
+      "label": "Principe clé",
+      "formula": "{{title}}",
+      "caption": "{{objective}}",
+      "color": "blue"
+    }
+  ]
+}

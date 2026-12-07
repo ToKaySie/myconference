@@ -1,0 +1,56 @@
+{
+  "title": "Lire le nombre dérivé f’(a)",
+  "subtitle": "La pente instantanée comme compteur de vitesse",
+  "discipline": "Mathématiques",
+  "roughness": 1.1,
+  "elements": [
+    {
+      "type": "plot",
+      "x": 110,
+      "y": 60,
+      "w": 780,
+      "h": 390,
+      "expr": "0.14 * x^2 + 0.55",
+      "domain": [0, 6],
+      "range": [0, 6],
+      "xLabel": "x",
+      "yLabel": "f(x)",
+      "grid": true,
+      "color": "ink",
+      "tangents": [
+        {
+          "x": 2.5,
+          "span": 2.0,
+          "color": "blue"
+        }
+      ],
+      "slopeTriangle": {
+        "x": 2.5,
+        "dx": 1.5,
+        "color": "slate",
+        "xLabel": "+1",
+        "yLabel": "f’(a)"
+      },
+      "points": [
+        {
+          "x": 2.5,
+          "label": "A",
+          "color": "ink",
+          "r": 7,
+          "labelPos": "above-left"
+        }
+      ]
+    },
+    {
+      "type": "formula",
+      "x": 145,
+      "y": 78,
+      "w": 350,
+      "h": 126,
+      "label": "Nombre dérivé",
+      "formula": "f’(a) = pente de la tangente",
+      "caption": "Variation verticale pour +1 en abscisse",
+      "color": "blue"
+    }
+  ]
+}
